@@ -78,9 +78,5 @@ Each topic should contain:
 - Review checklist
 - Related topics
 
----
 
-## 🔗 Related Projects
-
-This knowledge base is independent from implementation projects.
 
